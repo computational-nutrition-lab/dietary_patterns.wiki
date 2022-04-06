@@ -1,20 +1,17 @@
-# Welcome to the dietary_patterns wiki!
+# **UNDER CONSTRUCTION**
+## Welcome to the dietary_patterns wiki!
 
-## header 2
-
-Ordered list
+## Table of contents
 1. Installation
 2. Dependencies
 3. Clean your data
 4. %KCAL intake for carb, fat, and protein
 
-> Quotes
-> "Block of code starts from here"
-> End of quotes
-
 Code
-    `load the package
-    library(dietary_patterns)`
+```
+load the package
+library(dietary_patterns)
+```
 
 ***
 
