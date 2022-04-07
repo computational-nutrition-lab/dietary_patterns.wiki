@@ -1,11 +1,10 @@
-# **UNDER CONSTRUCTION**
-## Welcome to the dietary_patterns wiki!
+# **UNDER CONSTRUCTION**<br />Welcome to the dietary_patterns wiki!
 
 ## Table of contents
 1. Installation
 2. Dependencies
 3. Clean your data
-4. %KCAL intake for carb, fat, and protein
+4. %KCAL intake for carbohydrate, fat, and protein
 
 Code
 ```
